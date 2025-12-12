@@ -1,0 +1,52 @@
+.header {
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: #2a230b 1px solid;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    backdrop-filter: blur(10px);
+    z-index: 99;
+
+    &-nav {
+        display: flex;
+        align-items: center;
+        gap: 1.5rem;
+
+        button {
+            font-family: "Inter", sans-serif;
+            color: #fff;
+            opacity: 70%;
+            text-decoration: none;
+            font-size: 0.95rem;
+            border-radius: 2rem;
+            transition: all 0.15s ease;
+            border: none;
+            background: transparent;
+            cursor: pointer;
+
+            &:hover {
+                color: gray;
+            }
+
+            &.golden {
+                color: #000;
+                padding: 0.8rem 1.5rem;
+                font-size: 1rem;
+                background: linear-gradient(90deg, #ffcd37, #ce9b00);
+                transition: all 0.3s ease;
+                &:hover {
+                    background: linear-gradient(
+                        90deg,
+                        rgb(255, 201, 40),
+                        #ffc20c
+                    );
+                    box-shadow: rgba(255, 201, 40, 0.4) 0 0 20px;
+                }
+            }
+        }
+    }
+}

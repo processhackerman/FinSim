@@ -1,0 +1,55 @@
+#root {
+    color: #fff;
+    font-family: "Montserrat", sans-serif;
+    overflow: hidden;
+}
+
+h3.title {
+    font-size: 3.5rem;
+    color: #ECDBAD;
+    line-height: 0;
+    text-align: center;
+}
+
+.desc {
+    line-height: 1;
+    font-size: 1.2rem;
+    opacity: 60%;
+    margin-top: -0.3rem;
+    text-align: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    &-icon {
+        width: 3rem;
+        height: 3rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 3rem;
+        background: linear-gradient(90deg, #ffcd37, #C89A25);
+        color: #000;
+        box-shadow: rgba(255, 205, 55, 0.5) 0 0 20px;
+    }
+
+    &-body {
+        margin-top: -1rem;
+        h4 {
+            line-height: 0;
+            font-size: 1.8rem;
+            color: #D5AF35;
+        }
+        p {
+            line-height: 0;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            opacity: 70%;
+            font-family: "Inter", sans-serif;
+            margin-top: -1rem;
+        }
+    }
+}

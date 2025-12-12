@@ -1,0 +1,109 @@
+.how {
+    margin: 10rem auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    &-title.title {
+        text-align: center;
+        line-height: 0;
+    }
+
+    &-desc.desc {
+        line-height: 0;
+    }
+
+    &-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        justify-content: center;
+        align-items: stretch;
+        gap: 2rem;
+        max-width: 80vw;
+        margin-top: 3rem;
+        position: relative;
+
+        &__item {
+            border: #362D0E 1px solid;
+            padding: 3rem 2rem 2rem;
+            border-radius: 2rem;
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 1s ease;
+
+            &-number {
+                font-size: 5rem;
+                position: absolute;
+                top: 0;
+                z-index: -1;
+                font-weight: 600;
+                color: #D4AF36;
+                opacity: 30%;
+                line-height: 0.8;
+            }
+
+            &-icon {
+                display: inline-flex;
+                justify-content: center;
+                align-items: center;
+                background: #D0A832;
+                padding: 1rem;
+                border-radius: 1rem;
+                svg {
+                    width: 2rem;
+                    height: 2rem;
+                    color: #000;
+                }
+            }
+
+            &-title {
+                margin-top: 1rem;
+                font-size: 1.5rem;
+                color: #D4AF36;
+            }
+
+            &-desc {
+                margin-top: 1rem;
+                font-size: 0.9rem;
+                line-height: 1.5;
+                opacity: 60%;
+            }
+
+            &::before {
+                content: '';
+                position: absolute;
+                width: 20vw;
+                margin: 0px auto;
+                display: inline-flex;
+                justify-content: center;
+                filter: blur(40px);
+                height: 20%;
+                background: rgba(212, 175, 54, 0.1);
+            }
+
+            &:hover {
+                transform: scale(1.03);
+                border: #D4AF36 1px solid;
+                box-shadow: rgba(208, 168, 50, 0.3) 0 0 30px;
+            }
+
+            &.from-left {
+                transform: translateX(250px);
+            }
+
+            &.from-right {
+                transform: translateX(-250px);
+            }
+
+            &.from-center {
+                transform: translateY(90px) scale(0.8);
+            }
+
+            &.visible {
+                opacity: 1;
+                transform: translate(0, 0) scale(1);
+            }
+        }
+    }
+}

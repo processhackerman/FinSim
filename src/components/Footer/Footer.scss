@@ -1,0 +1,61 @@
+.footer {
+    border-top: 1px #2f250e solid;
+    padding: 3rem 0;
+    backdrop-filter: blur(1rem);
+
+    .top {
+        max-width: 80vw;
+        margin: 0px auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        p {
+            opacity: 60%;
+            font-size: 0.9rem;
+        }
+
+        .footer-contacts {
+            display: flex;
+            gap: 1rem;
+
+            svg {
+                cursor: pointer;
+                padding: 0.75rem;
+                border-radius: 2rem;
+                border: #2f250e 1px solid;
+                background: rgba(#ffa200, 5%);
+                box-shadow: rgba(#ffa200, 10%) 0 0 2rem;
+                transition: all 0.4s ease;
+
+                &:hover {
+                    transform: scale(1.1);
+                    box-shadow: rgba(#ffa200, 30%) 0 0 2rem;
+                    color: #ffa200;
+                }
+            }
+        }
+    }
+
+    .divider {
+        width: 80vw;
+        height: 2px;
+        background: linear-gradient(
+            90deg,
+            rgba(#2f250e, 0),
+            rgba(#2f250e, 1),
+            rgba(#2f250e, 0)
+        );
+        margin: 2rem auto;
+    }
+
+    .bottom {
+        text-align: center;
+        opacity: 60%;
+        line-height: 0.6;
+
+        p:last-child {
+            font-size: 0.8rem;
+        }
+    }
+}

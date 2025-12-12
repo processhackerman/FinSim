@@ -1,0 +1,53 @@
+.chart, .diagram {
+    padding: 1rem 2rem 2rem;
+    border: #61501D 1px solid;
+    border-radius: 2rem;
+    background: transparent;
+    backdrop-filter: blur(15px);
+    transition: all 0.6s ease;
+
+    &.from-left {
+        transform: translateX(-300px) scale(0.7);
+    }
+    &.from-right {
+        transform: translateX(300px) scale(0.7);
+    }
+    &.visible {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.chart:hover, .diagram:hover {
+    &:hover {
+        border: #907523 1px solid;
+        transform: scale(1.03);
+        box-shadow: rgba(198, 160, 51, 0.3) 0 0 3rem;
+    }
+}
+
+.charts-demo-grid {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 80vw;
+    margin: 0px auto;
+    margin-top: 8rem;
+    gap: 5rem;
+}
+
+.chart-label, .diagram-label {
+    font-size: 1.5rem;
+    margin-left: 1rem;
+    color: #C6A033;
+}
+
+.chart-container, .diagram-container {
+    height: 35vh;
+
+}
+
+.charts-demo {
+    padding-bottom: 10rem;
+}
